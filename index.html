@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Distribución MEMAZ · Resolución 02417</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="top">
+    <div class="eyebrow">Resolución 02417 · 06-08-2026</div>
+    <h1>Metropolitana de Manizales</h1>
+    <p class="subtitle"></p>
+  </header>
+
+  <main>
+    <div class="selector-bar">
+      <div class="field">
+        <label>1 · Metropolitana</label>
+        <input type="text" class="fixed-input" value="METROPOLITANA DE MANIZALES" readonly>
+      </div>
+      <div class="field">
+        <label for="selEstacion">2 · Filtrar por Estación</label>
+        <select id="selEstacion">
+          <option value="">— Seleccionar estación —</option>
+        </select>
+      </div>
+      <div class="btn-group">
+        <button class="btn" id="showAllBtn">Mostrar Todo</button>
+        <button class="btn btn-outline-red" id="resetBtn">Limpiar Filtros</button>
+      </div>
+    </div>
+
+    <div id="content"></div>
+  </main>
+
+  <footer>Dashboard generado a partir de "DISTRIBUCION_MEMAZ_06-08-2026_RESOLUCION_02417.xlsx" · Datos correspondientes a comandantes, CAI y subestaciones.</footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
